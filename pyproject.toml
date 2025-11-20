@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-optimiser"
+version = "0.1.0"
+description = "Context-Aware Serialization Middleware for optimal LLM token usage"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://github.com/CHIRAG-DID-THIS/Token-Optimiser"
+Repository = "https://github.com/CHIRAG-DID-THIS/Token-Optimiser"
+
+[tool.setuptools.packages.find]
+include = ["middleware"]
+exclude = ["middleware/__pycache__", "tests*", "*.pyc"]
